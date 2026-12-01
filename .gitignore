@@ -1,0 +1,19 @@
+# Dataset
+data/
+
+# File proposal
+GSD_Proposal_Kelompok 4 Final.pdf
+*Proposal*.pdf
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
