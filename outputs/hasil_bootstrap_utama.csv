@@ -1,0 +1,9 @@
+Skenario,Perbandingan,Selisih Macro-F1,95% CI,p-value,Signifikan (95%)
+F=18 (Lengkap),GATv2 - Baseline MLP,0.0111,"[+0.0069, +0.0156]",0.0,True
+F=18 (Lengkap),GATv2 - Kontrol 1: Complete Graph,-0.0003,"[-0.0036, +0.0031]",0.818,False
+F=18 (Lengkap),GATv2 - Kontrol 2: Random Recv,-0.0021,"[-0.0053, +0.0013]",0.218,False
+F=18 (Lengkap),GATv2 - Kontrol 3: MLP + TeamMean,0.0017,"[-0.0018, +0.0055]",0.38,False
+F=14 (Tanpa Posisi),GATv2 - Baseline MLP,0.055,"[+0.0492, +0.0610]",0.0,True
+F=14 (Tanpa Posisi),GATv2 - Kontrol 1: Complete Graph,0.0258,"[+0.0211, +0.0314]",0.0,True
+F=14 (Tanpa Posisi),GATv2 - Kontrol 2: Random Recv,0.0294,"[+0.0245, +0.0350]",0.0,True
+F=14 (Tanpa Posisi),GATv2 - Kontrol 3: MLP + TeamMean,0.0371,"[+0.0312, +0.0430]",0.0,True

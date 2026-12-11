@@ -3,8 +3,13 @@ data/
 
 # File proposal
 GSD_Proposal_Kelompok 4 Final.pdf
+GSD_Proposal_Kelompok 4 REVISI.docx.pdf
 PPT Proposal GSD_Kelompok 4.pdf
 *Proposal*.pdf
+
+# Cache graf berukuran besar
+*.pkl
+outputs/wyscout_graphs_cache.pkl
 
 # Python & Jupyter
 __pycache__/
